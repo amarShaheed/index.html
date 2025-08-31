@@ -1,0 +1,188 @@
+.table1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.table1 .tr1 td{
+    width: 200px;
+    
+}
+.table1 .tr2 td{
+    width: 100%;
+    height: 500px;
+    background-color:black;
+}
+.code{
+    color: white;
+    text-align: center;
+    font-size: 50px;
+    
+}
+.code2{
+    color: yellow;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30px;
+    margin-left: 10px;
+    
+    
+    
+}
+.input{
+    height: 30px;
+    width: 400px;
+    border-radius: 30px;
+    font-size: larger;
+    text-align: center;
+    margin-left: 390px;
+}
+.code3{
+    color: white;
+    margin-left:530px ;
+}
+.table2{
+    height: 100%;
+    width: 100%;
+    background-color: aquamarine;
+}
+
+
+
+.table2 tr{
+    height: 100px;
+}
+.ml{
+    color: black;
+    font-size: 60px;
+    text-align: center;
+}
+.button1{
+    margin-left: 240px;
+    border-radius: 20px;
+    height: 40px;
+    width: 100px;
+    background-color: antiquewhite;
+}   
+.language{
+    text-align: center;
+    font-size: 30px;
+}
+.button2{
+    border-radius: 20px;
+    margin-left: 240px;
+    height: 40px;
+    width: 100px;
+    background-color: aquamarine;
+
+}
+.button3{
+
+    border-radius: 20px;
+    margin-left: 240px;
+    height: 40px;
+    width: 100px;
+   background-color: violet;
+
+}
+.button4{
+    border-radius: 20px;
+    margin-left: 240px;
+    height: 40px;
+    width: 100px;
+    background-color: yellow;
+
+}
+img{
+    height: 400px;
+    width: 400px;
+    margin-left: 80px;
+}
+.table4{
+    height: 800px;
+    width: 100%;
+    background-color: black;
+}
+.c2{
+    color: white;
+    font-size: 40px;
+    background-color: aqua;
+    border-radius: 20px;
+}
+.i{
+    color: white;
+    font-size: 60px;
+    text-align: center;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+}
+.p{
+    color: white;
+    font-size: 60px;
+    text-align: center;
+    height: 200px;
+    width: 400px;
+    border-radius: 20px;
+}
+.div1{
+    color: white;
+    border-radius: 20px;
+    background-color:blue;
+    text-align: center;
+    height: 50px;
+    width: 200px;
+}
+.div2{
+    color: white;
+    border-radius: 20px;
+    background-color:blue;
+    text-align: center;
+    height: 50px;
+    width: 200px;
+
+}
+.div3{
+    color: white;
+    border-radius: 20px;
+    background-color:blue;
+    text-align: center;
+    height: 50px;
+    width: 200px;
+
+}
+.div4{
+    color: white;
+    border-radius: 20px;
+    background-color:blue;
+    text-align: center;
+    height: 50px;
+    width: 200px;
+
+}
+.table5{
+    width: 100%;
+    height: 600px;
+}
+.table5 .tr6 td{
+    padding-bottom: 500px;
+}
+.tr7{
+    font-size: 20px;
+}
+.tutorials{
+    font-size: 40px;
+    padding-bottom: 20px;
+    
+}
+.refernce{
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+.examples{
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+.Getcertified{
+    font-size: 40px;
+    padding-bottom: 20px;
+
+
+}
